@@ -3,10 +3,7 @@
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 <a href="https://vxtop.github.io/prisma/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-    <img src="docs/hero-claro.webp" width="100%" alt="Prisma: conversación con Claude en un espacio 3D de carpetas como cubos">
-  </picture>
+  <img src="docs/hero.webp" width="100%" alt="Prisma: conversación con Claude en un espacio 3D de carpetas como cubos">
 </a>
 
 <h1 align="center">Prisma</h1>
@@ -100,4 +97,4 @@ Prisma es una aplicación web local, como vxtop: un servidor Node.js (`server.js
 
 ---
 
-<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a> · <a href="https://virtuanista.github.io/">Portafolio</a> · <a href="https://virtuanista.github.io/p/prisma/">Ficha del proyecto</a></p>
